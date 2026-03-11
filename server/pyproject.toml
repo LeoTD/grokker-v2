@@ -1,0 +1,14 @@
+[project]
+name = "grokker-v2"
+version = "0.1.0"
+description = "Grokker made by Gemini"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "absl-py>=2.4.0",
+    "fastapi>=0.135.1",
+    "google-genai>=1.66.0",
+    "pydantic>=2.12.5",
+    "python-multipart>=0.0.22",
+    "uvicorn>=0.41.0",
+]
