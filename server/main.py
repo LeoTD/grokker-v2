@@ -179,11 +179,11 @@ def main(argv: List[str]) -> None:
     if len(argv) > 1:
         raise app.UsageError('Too many command-line arguments.')
         
-    api_key = os.environ.get("GEMINI_API_KEY")
-    if not api_key:
-        logging.warning("GEMINI_API_KEY environment variable is not set. AI nodes will fail.")
-    else:
-        genai.configure(api_key=api_key)
+    #api_key = os.environ.get("GEMINI_API_KEY")
+    #if not api_key:
+    #    logging.warning("GEMINI_API_KEY environment variable is not set. AI nodes will fail.")
+    #else:
+    #    genai.configure(api_key=api_key)
 
     # Mount static files to serve the React UI
     if os.path.exists(FLAGS.static_dir):
